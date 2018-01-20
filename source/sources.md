@@ -1,10 +1,18 @@
 ### Eco-conception 
 * BORDAGE, Frédéric avec la contribution de BORDAGE Stéphane et CHATARD Jérémy. Éco-conception web / les 115 bonnes pratiques. Doper son site et réduire son empreinte écologique. 2e édition, Paris, Eyrolles, 2015, 168 pages.
-### RGPD
-### Accessibilité web
 
+
+### Legislation
+* MAYENCE, Valérie. (2017). *Droit liés à l'informatique*. [document électronique]. EPHEC - 3TI.
+* GOBERT, Didier. (2017). *Gestion des droits de propriété intellectuelle
+dans les projets informatiques et multimédias*. [document électronique]
+* GOBERT, Didier. (2017).  *Comment développer un site web conforme à la loi*. [document électronique]
+
+### Accessibilité web
+* BLINDENZORG LICHT EN LIEFDE. Anysurfer, pour un internet plus accessible. [en ligne]. https://www.anysurfer.be/fr
 ### GIT
 * SCOTT Chacon et STRAUB Ben. Pro Git.2e édition [document électronique]. New york, Apress, 2014, https://git-scm.com/book/en/v2
 
 ### Divers
 * COLLECTIF (Collège François-Xavier-Garneau).Comment rédiger une bibliographie. [document électronique]. 2009. http://www2.cegep-fxg.qc.ca/biblio/documents/Comment%20r%C3%A9diger%20une%20bibliographie.pdf
+* DESAULNIERS, Dominic, A. (2017). Citer selon les normes de l'APA. http://guides.bib.umontreal.ca/disciplines/20-Citer-selon-les-normes-de-l-APA?tab=108 . 20-01-2018
