@@ -1,4 +1,4 @@
-* [Home](https://github.com/NicoleEtLui/trio_grelinette.wiki)
+* [Home](https://github.com/NicoleEtLui/trio_grelinette/wiki)
 * Client meeting
     * client meeting 2017/11/20
 * School feedback
