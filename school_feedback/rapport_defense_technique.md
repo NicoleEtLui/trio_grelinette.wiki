@@ -1,6 +1,9 @@
 # Rapport Défense technique de TFE - Martin Petit
 ## Un service informatisé pour une petite entreprise : *Le trio de la grelinette*
 
+### Lien et repository
+* https://github.com/NicoleEtLui/trio_grelinette
+
 ### Le trio de la grelinette
 Jeune SASPJ située à Mont-Saint-Guibert, *le trio*, incarné par François et Sébastien, produit une large gamme de légumes suivant les saisons avec pour objectif premier le respect de l'envirronement et la recherche de qualité et de naturel dans ce qu'il produit.<br>
 Il est possible de commander des légumes sur internet 2 fois par semaine : le mercredi où les commandes sont livrées à un point  de dépot sur Louvain-La-Neuve et le vendredi ou la commande est disponible directement sur le champ à Beaurieux.
@@ -40,5 +43,20 @@ A terme, ils aimeraient pouvoir gérer facilement un mail "automatisé" et régu
     * recettes
     * ...
 
+#### Solutions
+##### Besoins fonctionnels
+Ces besoins sont dérivés directement des problématiques exprimées juste avant. 
 
+* une présence en ligne indépendante pour exposer du contenu et héberger un outil de commande pour les utilisateurs, qu'ils soient réguliers ou occasionels.
 
+* un outil "mobile first" de gestion des stocks pour le trio.
+
+* un moyen de gérer les mails/newsletters efficacement et dans le respect du client
+
+##### Cadres et références 
+
+Pour aborder ce travail, il y a plusieurs axes que je voulais intégrer dans la conception et la réalisation du projet qui ont été bin accueillies par le trio, rejoignant leur philosophie : 
+
+* **l'éco-conception** : sensibilisé à cela de par notre cours de "Déontologie et RSE" donné par Me Hecquet et interessé par la protection de l'environnement en général, j'aimerais penser et réaliser ce projet autour de l'écoconception en ayant comme réfrence principale le livre de Frédéric Birdage : "Eco-conception web : les 115 bonnes pratiques". Toutes ne sont pas appliquables telles quelles pour tous les projets (certaines par exemple concernent des technologies en particulier), l'idée est d'en faire une sélection principale et dynamique (susceptible d'évoluer) comme "cadre" à suivre pour le projet, sélection disponible sur le [wiki](https://github.com/NicoleEtLui/trio_grelinette/wiki/bonnes_pratiques) github du projet.
+* **l'accessibilité web** : à nouveau c'est un concept qui nous a été présenter dans le cadre du cours de Me Hecquet et auquel j'ai tout de suite adhérer. Cela rentre parfaitement dans la philosophie du trio qui souhaite minimiser les barrières entre les gens et toucher le plus de monde possibles. Le cadre à respecter pour cette partie seront les recommandations du site www.anysurfer.be ( dont nous avons pu recevoir des intervenants en classe) et ainsi que les recommandations du [WAI](https://www.w3.org/WAI/) (Web Accessibility Initiative), initiative du W3C rassemblant des exemples et bonnes pratiques.
+*  **le RGPD** : comme dernière contrainte/référence avec lesquelles avancé pour ce projet, nous pensions (le trio et moi), qu'il serait intéressant de travailler sous la contrainte du RGPD qui entrera en vigueur à partir du 25 mai 2018. En effet nous serons amené à collecter et effectuer des traitements sur des données à caractère personelles, sujet du RGPD. Comme référence, nous utiliserons principalement les douments fournis lors de la formation reçues à l'EPHEC sur le sujet par M. Gobert, juriste. 
