@@ -2,7 +2,7 @@
 
 # Le trio de la grelinette
 ## Processus métier actuel
-* Un mail est envoyé deux fois par semaines (juste avant les deux jours de récoltes respectifs) à environ 400 personnes faisant partie de la mailing list. Ce mail contient le lien vers un "Google form" permettant au client de commander ses légumes, ainis que le lien vers une "Google Sheet" en lecture seule qu'il peut consulter une fois la commande réalisée afin de s'assurer que sa commande est passée. Le client peut commander jusqu'à 10h le jour de la récolte (mercredi et vendredi). 
+* Un mail est envoyé deux fois par semaines (juste avant les deux jours de récoltes respectifs) à environ 400 personnes faisant partie de la mailing list. Ce mail contient le lien vers un "Google form" permettant au client de commander ses légumes, ainsi que le lien vers une "Google Sheet" en lecture seule qu'il peut consulter une fois la commande réalisée afin de s'assurer que sa commande est passée. Le client peut commander jusqu'à 10h le jour de la récolte (mercredi et vendredi). 
 * Sur le champ, les récoltes sont faites entre 9h et 12h le mercredi et le vendredi en fonction des commandes qui se trouve sur la "Google Sheet" partagée.
 * Le mercredi les commandes sont livrées à un point de dépot sur Louvain-La-Neuve (le magasin Oxfam) ou le client peut aller chercher sa commande et récupérer un ticket qui lui indique combien il doit payer par virement. Le vendredi la commande est à aller chercher "sur le champ" à beaurieux. Le paiement se fait alors en cash ou, sur demande du client, par virement par après.
 * Il est aussi possible de ne pas faire de commande et d'aller acheter des légumes le vendredi en fonction des stocks restants. 
@@ -25,7 +25,7 @@
 Ces deux contraintes obligent à avoir une gestion de stock hyper dynamique et souple, ce qui est pour l'instant gérer en changeant 2 fois par semaine les produits disponibles dans le "Google form" envoyé.
 
 * au niveau du mailing, la liste des newsletter est géré avec une simple liste de contact dans Gmail. Ceci empêche d'envoyer certaines choses à toutes cette listes en même temps (le formulaire est envoyé sous forme de liens), car cela passerait pour du spam. La gestion de qui veut rester dans cette liste et qui veut en partir est très fastidieuse car cela ce fait au cas par cas par demande active du client. <br>
-A terme, ils aimeraient pouvoir gérer facilement un mail "automatisé" et régulier qui rappelerait aux gens de commander chaque semaine et un moyen facil et efficace pour envoyer des mails plus élaborés et plus ponctuels à leurs clients.
+A terme, ils aimeraient pouvoir gérer facilement un mail "automatisé" et régulier qui rappelerait aux gens de commander chaque semaine et un moyen facile et efficace pour envoyer des mails plus élaborés et plus ponctuels à leurs clients.
 
 * la plupart des outils qu'ils utilisent doivent être utilisable facilement et efficacement sur mobile notamment du au fait qu'ils sont souvent sur le champ ou en itinérance.
 
@@ -48,8 +48,8 @@ A terme, ils aimeraient pouvoir gérer facilement un mail "automatisé" et régu
     * faciliter la commande en 2-3 clics pour les clients réguliers
     * utiliser un système de *soldes* qui serait débiter automatiquement et à remplir régulièrement
     * **attention** ne pas perdre de vue les clients ponctuels.
-* imaginer proposer des fourchettes de prix pour les légumes ce vendant au poids afin de pouvoir donner le prix du panier au moment de la commande.
-## Traduction en besoin fonctionelle
+* imaginer proposer des fourchettes de prix pour les légumes se vendant au poids afin de pouvoir donner le prix du panier au moment de la commande.
+## Traduction en besoins fonctionels
 * Un hébergement web
     * un outil de commande (lien avec une DB)
     * du contenu statique
@@ -61,9 +61,9 @@ A terme, ils aimeraient pouvoir gérer facilement un mail "automatisé" et régu
 * Besoin d'évolutivité, le produit n'est pas obligé d'intégrer tout dès le départ mais il doit être possible de grandir et de greffer des choses dans le futur.
 
 ## Attentes personelles
-* J'aimerais travailler sur l'accessibilité et l'éco-conception web sur lesquels nous avons été sensibiliser cette année. Deux notions que le client à accueilli avec enthousiasme car rejoignant leur philosophie.
+* J'aimerais travailler sur l'accessibilité et l'éco-conception web sur lesquels nous avons été sensibilisés cette année. Deux notions que le client a accueilli avec enthousiasme car rejoignant la philosophie du projet.
 * J'aimerais aussi porter un oeil attentif au recommandation du [RGPD](http://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32016R0679), ce à quoi le client déjà légèrement informé à montrer un intérèt aussi.
-* De par ma formation de graphisme, j'aimerais réaliser un design "from scratch", seulement je me rends bien compte du temps d'intégration que cela demande en plus.
+* De par ma formation de graphiste, j'aimerais réaliser un design "from scratch", seulement je me rends bien compte du temps d'intégration que cela demande en plus.
 
 ## Questionnement
 * Jusqu'où le travail doit être défini avec le client, au niveau des fonctionnalitées ? de la finition ? à quoi sommes-nous tenus ? 
