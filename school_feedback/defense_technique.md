@@ -29,7 +29,7 @@
 ## Plan du rapport 
 
 * Sujet (quoi ? pour qui ? pourquoi ?)
-* Problématiques ? différence avec Sujet ?
+* Problématiques ?
 * Solution
     * Logique
     * Concrete
