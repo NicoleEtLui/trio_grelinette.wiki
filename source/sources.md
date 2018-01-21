@@ -12,6 +12,9 @@ dans les projets informatiques et multimédias*. [document électronique]
 
 ### Accessibilité web
 * BLINDENZORG LICHT EN LIEFDE. Anysurfer, pour un internet plus accessible. [en ligne]. https://www.anysurfer.be/fr
+* W3C. Accessibility. [en ligne] https://www.w3.org/standards/webdesign/accessibility
+* W3C. Web Accessibility Initiative (WAI) - home page | Web Accessibility Initiative (WAI) | W3C. [en ligne]. https://www.w3.org/WAI/
+
 ### GIT
 * SCOTT Chacon et STRAUB Ben. Pro Git.2e édition [document électronique]. New york, Apress, 2014, https://git-scm.com/book/en/v2
 
