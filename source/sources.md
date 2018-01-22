@@ -1,8 +1,8 @@
-### Eco-conception 
+### Green It
 * BORDAGE, Frédéric avec la contribution de BORDAGE Stéphane et CHATARD Jérémy. Éco-conception web / les 115 bonnes pratiques. Doper son site et réduire son empreinte écologique. 2e édition, Paris, Eyrolles, 2015, 168 pages.
 * UCM. Hardware et software en galère !. [en ligne].http://eco-conception.be/green4it/
 * UCM.Guide green it. [document électronique]. Repéré à http://www.ucm4eco.be/galerie/secteurs/guide%20green%20it.compressed.pdf
-
+* THE GREEN WEB FOUNDATION. The Green Web Foundation | Directory - The Green Web Foundation. [en ligne]. https://www.thegreenwebfoundation.org/directory/ 22/01/2018
 
 ### Legislation
 * MAYENCE, Valérie. (2017). *Droit liés à l'informatique*. [document électronique]. EPHEC - 3TI.
