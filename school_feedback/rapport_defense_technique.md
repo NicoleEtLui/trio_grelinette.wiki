@@ -62,4 +62,12 @@ Pour aborder ce travail, il y a plusieurs axes que je voulais intégrer dans la 
 *  **le RGPD** : comme dernière contrainte/référence avec lesquelles avancé pour ce projet, nous pensions (le trio et moi), qu'il serait intéressant de travailler sous la contrainte du RGPD qui entrera en vigueur à partir du 25 mai 2018. En effet nous serons amené à collecter et effectuer des traitements sur des données à caractère personelles, sujet du RGPD. Comme référence, nous utiliserons principalement les douments fournis lors de la formation reçues à l'EPHEC sur le sujet par M. Gobert, juriste. 
 
 ##### Besoin informatiques
-##### Rétroplanning
+* un url ou le service de commande pourra être disponible 
+    * *triogrelinette.be* encore disponible
+* un hébergement web qui combine la fiabilité et la relative proximité pour deux raison : éviter d'être hébergé aux USA ou en dehors de l'Europe afin de bénéficier de garantir la législation Européenne sur la protection des données aux utilisateurs. Deuxièmement la proximité géographique de l'hébergement permet déjà de minimiser le cout envirronementale du site. 
+    * [combell](https://www.combell.com/nl/), très bien coté autant en fiabilité qu'en green-it.
+* Une base de données pour gérer le stock des légumes et les utilisateurs inscrits
+* Une application mobile first afin de manipuler la DB et gérer le stock de légumes
+
+#### Rétroplanning
+#### Méthodologie
