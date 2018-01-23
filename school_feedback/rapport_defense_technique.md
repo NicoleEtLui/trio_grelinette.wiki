@@ -64,10 +64,68 @@ Pour aborder ce travail, il y a plusieurs axes que je voulais intégrer dans la 
 ##### Besoin informatiques
 * un url ou le service de commande pourra être disponible 
     * *triogrelinette.be* encore disponible
-* un hébergement web qui combine la fiabilité et la relative proximité pour deux raison : éviter d'être hébergé aux USA ou en dehors de l'Europe afin de bénéficier de garantir la législation Européenne sur la protection des données aux utilisateurs. Deuxièmement la proximité géographique de l'hébergement permet déjà de minimiser le cout envirronementale du site. 
-    * [combell](https://www.combell.com/nl/), très bien coté autant en fiabilité qu'en green-it.
+* un hébergement web 
+    * européen, pour garantir la législation européenne sur les onnées privées
+    * le plus proche possibles, pour limiter l'empreinte environnementale du site en réduisant le trajet des données.
+    * de type PaaS, l'idée est de pouvoir se concentrer sur le software sans devoir maintenir le hardware en cas de panne. La contrepartie est la baisse de controle sur certaines fonctionnalités du serveur (mise en cache, ...).
+    * ex : clever-cloud (france), combell (france), ovh (france)
+* un site web
+    * les technologies utilisées pour le back-end dépendront notamment de la solution d'hébergement, j'aimerais travailler en nodejs
+    * pour lefront-end j'aimerais apprendre à utiliser la librairie react
 * Une base de données pour gérer le stock des légumes et les utilisateurs inscrits
+    * la technologie utilisée dépendra elle aussi de la solution d'hébergement trouvée, préférence pour PostgreSQL ou dans une autre approche NoSQL que j'aimerais découvrir. 
 * Une application mobile first afin de manipuler la DB et gérer le stock de légumes
+    * je pense développer une web app mobile (Progressive Web App) dans le premier temps et voir par la suite si une application native (Android) se justifie.
 
 #### Rétroplanning
-#### Méthodologie
+J'aimerais travailler sous forme de sprint régulier (2 semaines), afin d'éviter de devoir prévoir des choses à trop long termes de facon irréalistes et qu'à la fin de chaque sprint, un retour soit fait et des ajustements soit pris sur des choses concrètes. J'imaginais, si possible rencontrer mon client toutes les deux semaines. J'aimerais aussi ménager des espaces pour rencontre l'utilisateur final et lui présenter le produit pour avoir des retours
+Cet planning est à titre indicatif et pourra subir des changements au cours du qaudrimestre en fonction de l'avancée du projet ou des prioritisations du client.
+
+**JANVIER**
+* 24 : *Défense technique* 
+* 27 : rencontre client
+
+**FEVRIER**
+* 4 : solution d'hébergement + technologie en découlant choisie 
+* 17 : 
+    * site disponible en ligne
+    * base de données prête à l'emploi
+    * base de données modifiable via une interface fonctionelle
+* 18 : rencontre client
+
+**MARS**
+* 3 : 
+    * fonctionnalité de commande implémentée
+    * interface commande esthétisée (UI/UX)
+* 4 : rencontre client + prévoir un retour utilisateur
+* 6 : *Rencontre avec le rapporteur* 
+* 17 :
+    *  inscription à la newsletter fonctionelle
+    *  solution gestion des mails et newsletter
+    *  écran pour gestion stock et gestion commande sur l'app mobile
+* 18 : rencontre client
+* 24 : *mail d'avancement au rapporteur*
+* 31 : 
+    * gestion stock et commande fonctionelle sur l'app mobile 
+    * espace tampon pour éventuel retard
+
+**AVRIL**
+* 1 : rencontre client + deuxieme retour utilisateur si besoin
+* 14 : 
+    * app mobile "esthétisée" (UI/UX)
+    * solution de gestion de paiements proposées
+* 24: *Remise document 2*
+* 28 : 
+    * gestion de paiement implémentée en fonction des solutions choisies
+    * solution d'ajout de contenu statique proposées
+* 29 : rencontre client
+
+**MAI**
+* 12 : ajout de contenu implémenté en fonction des solutions choisies
+* 13 : rencontre client finale (envisager le futur, ce qui a été, pas été, ...)
+* 24 : rapport écrit terminé + partie pratique finie (cfr: "definition of done" sur le github du projet)
+* -> 30 : relectures
+* 31 : impressions finales
+**JUIN**
+* 5 : *dépot TFE*
+* 18 : *défense TFE*
