@@ -23,7 +23,7 @@ Désireux d'en faire un projet plus large que la vente de légumes, le Trio s'es
 
 #### Problématiques
 
-* La production de légumes est dépendante de facteurs externes parfois capricieux (la météo) et la production est "instable" dans le sens où elle varie avec les saisons (on ne fait pas tout pousser, n'importe quand) ce qui rend l'offre et la demande elle aussi relativement instable. De plus, il est nécessaire de faire 2 jours de ventes par semaine pour pouvoir écouler la production qui risque de trop (maturer) d’arriver trop vite à maturation et ainsi garantir la fraicheur du produit. <br>
+* La production de légumes est dépendante de facteurs externes parfois capricieux (la météo) et la production est "instable" dans le sens où elle varie avec les saisons (on ne fait pas tout pousser, n'importe quand) ce qui rend l'offre et la demande elle aussi relativement instable. De plus, il est nécessaire de faire 2 jours de ventes par semaine pour pouvoir écouler la production qui risque de d’arriver trop vite à maturation et ainsi garantir la fraicheur du produit. <br>
 Ces deux contraintes **obligent à avoir une gestion de stock hyper dynamique et souple**, ce qui est pour l'instant géré en changeant 2 fois par semaine les produits disponibles dans le "Google Form" envoyé aux consommateurs.
 
 * La liste des newsletters est gérée avec une simple liste de contact dans Gmail. Ceci empêche d'envoyer certaines choses à toute cette liste en même temps (le formulaire est envoyé sous forme de liens), car cela passerait pour du spam. **La gestion de ceux qui veulent rester dans cette liste et qui veulent la quitter est très fastidieuse car cela se fait au cas par cas, par demande active du client et à travers l'interface de Gmail.**<br>
@@ -35,7 +35,7 @@ Ces deux contraintes **obligent à avoir une gestion de stock hyper dynamique et
 
 * Le seul point d'ancrage en ligne du Trio se trouve pour l'instant sur Facebook. Cela ne colle pas à leur philosophie, ils aimeraient devenir **indépendants des grosses structures comme Google et Facebook.**
 
-* La gestion des bénévoles voulant venir aider au champs se fait aussi sur base d'une « mailing list ». Nos gestionnaires  voudraient simplifier et clarifier le processus pour qu'il soit **plus facile de voir comment les aider et les contacter ** 
+* La gestion des bénévoles voulant venir aider au champs se fait aussi sur base d'une « mailing list ». Nos gestionnaires  voudraient simplifier et clarifier le processus pour qu'il soit **plus facile de voir comment les aider et les contacter**. 
 * Le Trio a aussi comme philosophie d'éduquer/sensibiliser autour de leur projet. Pour ça il aimerait **proposer et partager du contenu** en lien avec leur activités.
     * actus du projet
     * articles sur l'agriculture
@@ -61,7 +61,7 @@ Pour aborder ce travail, il y a plusieurs axes que nous voudrions intégrer dans
 *  **le RGPD** : La dernière contrainte/référence à envisager pour ce projet concerne l’aspect légal  concernant les activités d’une entreprise en ligne. Nous pensions (le Trio et moi), qu'il serait intéressant de travailler sous la contrainte du RGPD qui entrera en vigueur à partir du 25 mai 2018. En effet nous serons amenés à collecter et effectuer des traitements sur des données à caractère personnel, sujet du RGPD. Comme référence, nous utiliserons principalement les  documents fournis lors de la formation reçues à l'EPHEC sur le sujet par Monsieur Gobert, juriste. 
 
 ##### Besoins informatiques
-*Un url où le service de commande pourra être disponible. 
+* Un url où le service de commande pourra être disponible. 
     * *triogrelinette.be* est encore disponible.
 * Un hébergement web 
     * Européen, pour garantir la législation européenne sur les données privées.
@@ -77,15 +77,17 @@ Pour aborder ce travail, il y a plusieurs axes que nous voudrions intégrer dans
     * Nous pensons développer une web app mobile (Progressive Web App) dans un premier temps et voir par la suite si une application native (Android) se justifie.
 
 #### Rétroplanning
-Nous voudrions  travailler sous forme de sprint régulier (2 semaines), afin d'éviter de devoir prévoir des choses à trop longs termes de façon irréalistes pour qu'à la fin de chaque sprint, un retour soit fait et des ajustements soit pris sur des éléments concrets. Nous imaginions, si possible rencontrer mon client toutes les deux semaines. Nous pensions également (aussi) ménager des espaces pour rencontrer l'utilisateur final et lui présenter le produit afin de bénéficier de ses retours.
+Nous voudrions  travailler sous forme de sprint régulier (2 semaines), afin d'éviter de devoir prévoir des choses à trop longs termes de façon irréalistes pour qu'à la fin de chaque sprint, un retour soit fait et des ajustements soit pris sur des éléments concrets. Nous imaginions, si possible rencontrer mon client toutes les deux semaines. Nous pensions également ménager des espaces pour rencontrer l'utilisateur final et lui présenter le produit afin de bénéficier de ses retours.
 Ce planning est présenté à titre indicatif et pourra subir des changements au cours du quadrimestre en fonction de l'avancée du projet ou des priorisations du client.
 
 **JANVIER**
+
 * **24** : *Défense technique* 
 * **27** : Rencontre client
 
 **FEVRIER**
-* **4** : Décision finale Solution d'hébergement 
+
+* **4** : Décision finale solution d'hébergement 
 * **17** : 
     * Site disponible en ligne
     * Base de données prête à l'emploi
@@ -93,6 +95,7 @@ Ce planning est présenté à titre indicatif et pourra subir des changements au
 * **18** : Rencontre client
 
 **MARS**
+
 * **3** : 
     * Fonctionnalité de commande implémentée
     * Interface commande esthétisée (UI/UX)
@@ -109,6 +112,7 @@ Ce planning est présenté à titre indicatif et pourra subir des changements au
     * Espace tampon pour éventuel retard
 
 **AVRIL**
+
 * **1** : Rencontre client + deuxième retour utilisateur si besoin
 * **14** : 
     * app mobile "esthétisée" (UI/UX)
@@ -120,6 +124,7 @@ Ce planning est présenté à titre indicatif et pourra subir des changements au
 * **29** : Rencontre client
 
 **MAI**
+
 * **12** : Ajout de contenu implémenté en fonction des solutions choisies
 * **13** : Rencontre client finale (envisager le futur, ce qui a été, pas été, ...)
 * **24** : Rapport écrit terminé + partie pratique finie 
@@ -127,5 +132,6 @@ Ce planning est présenté à titre indicatif et pourra subir des changements au
 * **31** : Impressions finales
 
 **JUIN**
+
 * **5** : *Dépôt TFE*
 * **18** : *Défense TFE*

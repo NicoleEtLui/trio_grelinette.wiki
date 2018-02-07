@@ -3,6 +3,7 @@
 * UCM. Hardware et software en galère !. [en ligne].http://eco-conception.be/green4it/
 * UCM.Guide green it. [document électronique]. Repéré à http://www.ucm4eco.be/galerie/secteurs/guide%20green%20it.compressed.pdf
 * THE GREEN WEB FOUNDATION. The Green Web Foundation | Directory - The Green Web Foundation. [en ligne]. https://www.thegreenwebfoundation.org/directory/ 22/01/2018
+* GREENGEEKS WEB HOSTING. How much Space does my Website need? - GreenGeeks®. [en ligne]. https://www.greengeeks.com/kb/4096/how-much-space-does-my-website-need/
 
 ### Legislation
 * MAYENCE, Valérie. (2017). *Droit liés à l'informatique*. [document électronique]. EPHEC - 3TI.
