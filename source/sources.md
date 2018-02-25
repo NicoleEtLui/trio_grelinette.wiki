@@ -19,6 +19,8 @@ dans les projets informatiques et multimédias*. [document électronique]
 ### GIT
 * SCOTT Chacon et STRAUB Ben. Pro Git.2e édition [document électronique]. New york, Apress, 2014, https://git-scm.com/book/en/v2
 
+### Mail
+* https://www.formget.com/gmail-contact-importer/
 ### Divers
 * COLLECTIF (Collège François-Xavier-Garneau).Comment rédiger une bibliographie. [document électronique]. 2009. http://www2.cegep-fxg.qc.ca/biblio/documents/Comment%20r%C3%A9diger%20une%20bibliographie.pdf
 * DESAULNIERS, Dominic, A. (2017). Citer selon les normes de l'APA. http://guides.bib.umontreal.ca/disciplines/20-Citer-selon-les-normes-de-l-APA?tab=108 . 20-01-2018
