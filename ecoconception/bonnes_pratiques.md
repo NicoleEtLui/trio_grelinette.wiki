@@ -39,3 +39,7 @@ Les points qui ne sont pas repris ci-dessous sont des points qui soit ne présen
 - [ ] n° 87 : Utiliser des serveurs virtualisés
 - [ ] n° 98 : Ne pas générer de page 404
 - [ ] n° 107 : mettre en cache les réponses ajax
+### Contenu
+- [ ] n° 111 : N'utiliser que des adresses e-mail double opt-in
+- [ ] n° 112 : préférer le texte brut au HTML (en cas d'email)
+- [ ] n° 114 : Adapter les textes aux Web
