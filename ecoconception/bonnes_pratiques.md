@@ -1,9 +1,12 @@
 
-Les points qui ne sont pas repris ci-dessous sont des points qui soit ne présentait pas d'intérêt à mon échelle, soit je n'avais pas la possibilité de les appliquer (par exemple celles qui concernent la configuration serveur), soit parce qu'elles étaient simplement de bonnes pratiques (ex : N° 14 - limiter l'utilisation de Flash, N° 19 - Supprimer les balises images dont l'attribut src est vide).
+Ces bonnes pratiques ont guidé tout le développement du projet, de l'analyse à la construction. Si une règles n'est pas cochée c'est soit qu'une relecture du code doit être faite pour vérifier son implémentation, soit qu'elle s'est révélée non pertinente au cours du projet.
+
+Ces recommandations sont tirées du livre écrit par Frédéric Bordage :
+> BORDAGE, Frédéric avec la contribution de BORDAGE Stéphane et CHATARD Jérémy. Éco-conception web / les 115 bonnes pratiques. Doper son site et réduire son empreinte écologique. 2e édition, Paris, Eyrolles, 2015, 168 pages.
 
 ### Conception
 - [x] n° 1 : Éliminer les fonctionnalités non essentielles
-- [ ] n° 4 : Prférer la saisie assistée à l'autocomplétion
+- [ ] n° 4 : Préférer la saisie assistée à l'autocomplétion
 - [x] n° 6 : Favoriser un design simple , épuré et adapté au web
 - [ ] n° 11 : Choisir les technologies les plus adaptées
 - [x] n° 12 : Utiliser un framework ou développer sur mesure
