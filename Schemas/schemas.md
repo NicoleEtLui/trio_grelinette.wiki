@@ -1,5 +1,5 @@
 #### Use-case Diagram
-![Use-case Diagram](../assets/use_case_diagram.png)
+![Use-case Diagram](https://raw.githubusercontent.com/wiki/NicoleEtLui/trio_grelinette//assets/use_case_diagram.png)
 
 #### Schéma Entité-Association
 ![Use-case Diagram](../assets/trio_grelinette_EA.png)
